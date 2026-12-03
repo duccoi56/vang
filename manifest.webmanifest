@@ -1,13 +1,14 @@
 {
-  "name": "XAU/USD & SJC Radar — Tích sản Vàng",
+  "name": "XAU/USD & SJC Radar — Tích sản Vàng v2",
   "short_name": "Vàng Radar",
-  "description": "Phân tích, dự báo giá vàng D1/W1, sổ tay giá vốn và tín hiệu mua tích sản.",
+  "description": "Phân tích kỹ thuật D1/W1, biểu đồ Nến Nhật, sổ tay giá vốn Nhẫn/SJC, cảnh báo mốc giá, đèn tín hiệu tích sản và kiểm thử Smart DCA 10 năm.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#070b14",
   "theme_color": "#070b14",
+  "categories": ["finance", "utilities"],
   "icons": [
     {
       "src": "./icon-192.png",
